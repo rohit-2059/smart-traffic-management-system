@@ -41,7 +41,7 @@ An intelligent traffic light control system with real-time visualization, emerge
 ### Installation
 ```bash
 # Clone the repository
-git clone <your-repo-url>
+git clone https://github.com/rohit-2059/smart-traffic-management-system
 cd smart-traffic-management
 
 # Install dependencies
